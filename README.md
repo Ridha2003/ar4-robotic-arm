@@ -8,9 +8,9 @@ closed-loop stepper motors with encoders on every joint, driven by a Teensy 4.1 
 AR4 HMI on a PC.
 
 <p align="center">
-  <a href="docs/videos/ar4_demo.mp4"><img src="docs/videos/ar4_demo_preview.jpg" width="40%" alt="Demo video: the AR4 arm moving under HMI control (click to play)"></a>
+  <a href="docs/videos/ar4_demo.mp4"><img src="docs/videos/ar4_demo.gif" width="40%" alt="Demo video: the AR4 arm moving under HMI control (click for the full video)"></a>
 </p>
-<p align="center"><sub>Demo video: the assembled arm moving under HMI control (click to play).</sub></p>
+<p align="center"><sub>Demo video: the assembled arm moving under HMI control (click for the full video).</sub></p>
 
 <p align="center">
   <img src="docs/images/encoder_closed_loop_test.jpg" width="40%" alt="Closed-loop J2 encoder test reaching 90.09 degrees">
